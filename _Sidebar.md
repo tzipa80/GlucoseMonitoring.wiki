@@ -1,1 +1,1 @@
-New sidebar
+My New sidebar
